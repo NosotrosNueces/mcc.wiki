@@ -2,13 +2,13 @@ Welcome to the mcc wiki!
 
 Docs
 -------
-[MC Protocol source](wiki.vg)
+[MC Protocol source](http://wiki.vg)
 
-[Doxygen](mcc.lf.lc)
+[Doxygen](http://mcc.lf.lc)
 
 
 Streams
 ------
-[Test world stream](twitch.tv/waytoomanyhumans)
+[Test world stream](http://twitch.tv/waytoomanyhumans)
 
-[Dev stream](twitch.tv/jdong820)
+[Dev stream](http://twitch.tv/jdong820)
