@@ -11,7 +11,7 @@ Structs can be serialized to bytes by defining a format string for the packet se
 | `q` | 16 bytes |
 | `s` | string   |
 | `v` | varint32 |
-| `k` | Slot     |
+| `S` | Slot     |
 | `*` | array    |
 
 Note: the array format character is a prefix to other types (e.g. `*b` for a char array).
