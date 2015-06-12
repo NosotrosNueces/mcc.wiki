@@ -1,7 +1,11 @@
 Welcome to the mcc wiki!
 
-Docs
--------
+This wiki is dedicated to developing mcc.
+
+Useful links
+------------
+[Protocol Format Strings](https://github.com/NosotrosNueces/mcc/wiki/Protocol-Format-Strings)
+
 [MC Protocol source](http://wiki.vg)
 
 [Doxygen](http://mcc.lf.lc)
